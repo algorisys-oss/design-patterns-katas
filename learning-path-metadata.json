@@ -1,0 +1,253 @@
+{
+  "name": "Design Patterns Path",
+  "description": "Design patterns from first principles: SOLID, the 23 Gang of Four patterns, then modern concurrency, architecture, distributed, data, UI, deployment and AI patterns, compared side by side across languages.",
+  "role": "software-engineer",
+  "tech_stack": [
+    "Design Patterns",
+    "Software Architecture",
+    "Object-Oriented Design"
+  ],
+  "kata_app_url": "https://algorisys-oss.github.io/design-patterns-katas/",
+  "is_active": true,
+  "phases": [
+    {
+      "id": "design-patterns-phase-1-foundations",
+      "name": "Phase 1: Foundations",
+      "description": "The SOLID principles the patterns rest on.",
+      "kata_ids": [
+        "single-responsibility",
+        "open-closed",
+        "liskov-substitution",
+        "interface-segregation",
+        "dependency-inversion"
+      ],
+      "passing_score": 60,
+      "order": 1
+    },
+    {
+      "id": "design-patterns-phase-2-creational",
+      "name": "Phase 2: Creational",
+      "description": "How objects get made, decoupled from their concrete types.",
+      "kata_ids": [
+        "abstract-factory",
+        "builder",
+        "factory-method",
+        "prototype",
+        "singleton"
+      ],
+      "passing_score": 60,
+      "order": 2
+    },
+    {
+      "id": "design-patterns-phase-3-structural",
+      "name": "Phase 3: Structural",
+      "description": "How objects and classes compose into larger structures.",
+      "kata_ids": [
+        "adapter",
+        "bridge",
+        "composite",
+        "decorator",
+        "facade",
+        "flyweight",
+        "proxy"
+      ],
+      "passing_score": 60,
+      "order": 3
+    },
+    {
+      "id": "design-patterns-phase-4-behavioral",
+      "name": "Phase 4: Behavioral",
+      "description": "How objects collaborate and share responsibility at runtime.",
+      "kata_ids": [
+        "chain-of-responsibility",
+        "command",
+        "interpreter",
+        "iterator",
+        "mediator",
+        "memento",
+        "observer",
+        "state",
+        "strategy",
+        "template-method",
+        "visitor"
+      ],
+      "passing_score": 60,
+      "order": 4
+    },
+    {
+      "id": "design-patterns-phase-5-concurrency",
+      "name": "Phase 5: Concurrency",
+      "description": "Coordinating work across threads, processes, and async tasks.",
+      "kata_ids": [
+        "worker-pool",
+        "producer-consumer",
+        "future-promise",
+        "actor",
+        "pub-sub",
+        "fan-out-fan-in"
+      ],
+      "passing_score": 60,
+      "order": 5
+    },
+    {
+      "id": "design-patterns-phase-6-architectural",
+      "name": "Phase 6: Architectural",
+      "description": "How whole systems are organized: layers, boundaries, and flow.",
+      "kata_ids": [
+        "layered",
+        "model-view-controller",
+        "hexagonal",
+        "repository",
+        "unit-of-work",
+        "dependency-injection",
+        "cqrs",
+        "event-sourcing"
+      ],
+      "passing_score": 60,
+      "order": 6
+    },
+    {
+      "id": "design-patterns-phase-7-distributed",
+      "name": "Phase 7: Distributed & Cloud",
+      "description": "Resilience and coordination across services and the network.",
+      "kata_ids": [
+        "circuit-breaker",
+        "retry",
+        "timeout",
+        "bulkhead",
+        "saga",
+        "cache-aside",
+        "strangler-fig",
+        "leader-election"
+      ],
+      "passing_score": 60,
+      "order": 7
+    },
+    {
+      "id": "design-patterns-phase-8-messaging",
+      "name": "Phase 8: Messaging & Integration",
+      "description": "Moving data between systems with queues, events, and routers.",
+      "kata_ids": [
+        "message-channel",
+        "pipes-and-filters",
+        "content-based-router",
+        "splitter",
+        "aggregator",
+        "dead-letter-queue"
+      ],
+      "passing_score": 60,
+      "order": 8
+    },
+    {
+      "id": "design-patterns-phase-9-data",
+      "name": "Phase 9: Data & Persistence",
+      "description": "Persistence and the shape of data access.",
+      "kata_ids": [
+        "data-mapper",
+        "active-record",
+        "identity-map",
+        "lazy-loading",
+        "data-transfer-object"
+      ],
+      "passing_score": 60,
+      "order": 9
+    },
+    {
+      "id": "design-patterns-phase-10-functional",
+      "name": "Phase 10: Functional",
+      "description": "Composition, purity, and values over control flow.",
+      "kata_ids": [
+        "option-result",
+        "currying",
+        "memoization",
+        "function-composition",
+        "immutability",
+        "lens"
+      ],
+      "passing_score": 60,
+      "order": 10
+    },
+    {
+      "id": "design-patterns-phase-11-ui",
+      "name": "Phase 11: UI & Frontend",
+      "description": "Structuring user interfaces and their state.",
+      "kata_ids": [
+        "container-presentational",
+        "unidirectional-data-flow",
+        "provider",
+        "reactive-state",
+        "optimistic-ui",
+        "compound-components"
+      ],
+      "passing_score": 60,
+      "order": 11
+    },
+    {
+      "id": "design-patterns-phase-12-deployment",
+      "name": "Phase 12: Deployment & DevOps",
+      "description": "Shipping and operating software: release, rollout, and ops.",
+      "kata_ids": [
+        "blue-green",
+        "canary",
+        "rolling-deployment",
+        "feature-flags",
+        "sidecar",
+        "infrastructure-as-code"
+      ],
+      "passing_score": 60,
+      "order": 12
+    },
+    {
+      "id": "design-patterns-phase-13-anti-patterns",
+      "name": "Phase 13: Anti-Patterns",
+      "description": "Common traps, and what to do instead.",
+      "kata_ids": [
+        "god-object",
+        "spaghetti-code",
+        "golden-hammer",
+        "premature-optimization",
+        "copy-paste-programming"
+      ],
+      "passing_score": 60,
+      "order": 13
+    },
+    {
+      "id": "design-patterns-phase-14-ai",
+      "name": "Phase 14: AI & LLM Patterns",
+      "description": "Retrieval, agents, and reliability patterns for LLM-powered systems.",
+      "kata_ids": [
+        "rag",
+        "chunking-embedding",
+        "hybrid-search",
+        "query-rewriting",
+        "structured-output",
+        "prompt-chaining",
+        "few-shot",
+        "react",
+        "tool-use",
+        "reflection",
+        "router",
+        "memory",
+        "llm-as-judge",
+        "guardrails",
+        "semantic-caching",
+        "model-cascade",
+        "human-in-the-loop"
+      ],
+      "passing_score": 60,
+      "order": 14
+    },
+    {
+      "id": "design-patterns-phase-15-playbooks",
+      "name": "Phase 15: Playbooks",
+      "description": "Whole systems built from the patterns: low-code, workflow, multi-agent.",
+      "kata_ids": [
+        "playbook-json-low-code",
+        "playbook-workflow-engine",
+        "playbook-multi-agent"
+      ],
+      "passing_score": 60,
+      "order": 15
+    }
+  ]
+}

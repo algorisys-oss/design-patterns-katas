@@ -1,0 +1,962 @@
+{
+  "version": 1,
+  "app": "design-patterns-katas",
+  "capabilities": {
+    "needs_token": false
+  },
+  "tracks": [
+    {
+      "key": "foundations",
+      "name": "Principles",
+      "prefix": "/kata"
+    },
+    {
+      "key": "gof",
+      "name": "Gang of Four",
+      "prefix": "/kata"
+    },
+    {
+      "key": "modern",
+      "name": "Modern Patterns",
+      "prefix": "/kata"
+    }
+  ],
+  "katas": [
+    {
+      "id": "single-responsibility",
+      "title": "Single Responsibility Principle",
+      "track": "foundations",
+      "track_name": "Principles",
+      "section": "1. Foundations",
+      "path": "#/kata/single-responsibility",
+      "description": "A class or module should have one reason to change: one job, one owner of that job."
+    },
+    {
+      "id": "open-closed",
+      "title": "Open/Closed Principle",
+      "track": "foundations",
+      "track_name": "Principles",
+      "section": "1. Foundations",
+      "path": "#/kata/open-closed",
+      "description": "Software entities should be open for extension but closed for modification."
+    },
+    {
+      "id": "liskov-substitution",
+      "title": "Liskov Substitution Principle",
+      "track": "foundations",
+      "track_name": "Principles",
+      "section": "1. Foundations",
+      "path": "#/kata/liskov-substitution",
+      "description": "Subtypes must be usable anywhere their base type is expected, without surprising the caller."
+    },
+    {
+      "id": "interface-segregation",
+      "title": "Interface Segregation Principle",
+      "track": "foundations",
+      "track_name": "Principles",
+      "section": "1. Foundations",
+      "path": "#/kata/interface-segregation",
+      "description": "No client should be forced to depend on methods it doesn't use; prefer small, focused interfaces."
+    },
+    {
+      "id": "dependency-inversion",
+      "title": "Dependency Inversion Principle",
+      "track": "foundations",
+      "track_name": "Principles",
+      "section": "1. Foundations",
+      "path": "#/kata/dependency-inversion",
+      "description": "Depend on abstractions, not concretions: high-level policy shouldn't rely on low-level detail."
+    },
+    {
+      "id": "abstract-factory",
+      "title": "Abstract Factory",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "2. Creational",
+      "path": "#/kata/abstract-factory",
+      "description": "Create families of related objects through one interface, without naming their concrete classes."
+    },
+    {
+      "id": "builder",
+      "title": "Builder",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "2. Creational",
+      "path": "#/kata/builder",
+      "description": "Construct a complex object step by step, separating how it's built from what it becomes."
+    },
+    {
+      "id": "factory-method",
+      "title": "Factory Method",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "2. Creational",
+      "path": "#/kata/factory-method",
+      "description": "Define an interface for creating an object, but let the caller decide which concrete type to make."
+    },
+    {
+      "id": "prototype",
+      "title": "Prototype",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "2. Creational",
+      "path": "#/kata/prototype",
+      "description": "Create new objects by cloning an existing instance instead of building one from scratch."
+    },
+    {
+      "id": "singleton",
+      "title": "Singleton",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "2. Creational",
+      "path": "#/kata/singleton",
+      "description": "Ensure a class has exactly one instance and give the whole program one point of access to it."
+    },
+    {
+      "id": "adapter",
+      "title": "Adapter",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "3. Structural",
+      "path": "#/kata/adapter",
+      "description": "Convert one interface into another so classes that couldn't work together now can."
+    },
+    {
+      "id": "bridge",
+      "title": "Bridge",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "3. Structural",
+      "path": "#/kata/bridge",
+      "description": "Split an abstraction from its implementation so the two can vary independently."
+    },
+    {
+      "id": "composite",
+      "title": "Composite",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "3. Structural",
+      "path": "#/kata/composite",
+      "description": "Treat individual objects and groups of objects the same way through one interface."
+    },
+    {
+      "id": "decorator",
+      "title": "Decorator",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "3. Structural",
+      "path": "#/kata/decorator",
+      "description": "Add behavior to an object by wrapping it, without changing its class or other instances."
+    },
+    {
+      "id": "facade",
+      "title": "Facade",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "3. Structural",
+      "path": "#/kata/facade",
+      "description": "Provide one simple interface to a complex subsystem so callers don't wrestle its parts."
+    },
+    {
+      "id": "flyweight",
+      "title": "Flyweight",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "3. Structural",
+      "path": "#/kata/flyweight",
+      "description": "Share common state across many objects to cut memory when you have huge numbers of them."
+    },
+    {
+      "id": "proxy",
+      "title": "Proxy",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "3. Structural",
+      "path": "#/kata/proxy",
+      "description": "Stand in for another object to control access to it: lazily, remotely, or with guards."
+    },
+    {
+      "id": "chain-of-responsibility",
+      "title": "Chain of Responsibility",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "4. Behavioral",
+      "path": "#/kata/chain-of-responsibility",
+      "description": "Pass a request along a chain of handlers; each one either handles it or forwards it to the next."
+    },
+    {
+      "id": "command",
+      "title": "Command",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "4. Behavioral",
+      "path": "#/kata/command",
+      "description": "Turn a request into an object, so you can queue, log, undo, or parameterize actions."
+    },
+    {
+      "id": "interpreter",
+      "title": "Interpreter",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "4. Behavioral",
+      "path": "#/kata/interpreter",
+      "description": "Define a grammar for a small language and an interpreter that evaluates its sentences."
+    },
+    {
+      "id": "iterator",
+      "title": "Iterator",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "4. Behavioral",
+      "path": "#/kata/iterator",
+      "description": "Traverse a collection's elements one by one without exposing how it's stored."
+    },
+    {
+      "id": "mediator",
+      "title": "Mediator",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "4. Behavioral",
+      "path": "#/kata/mediator",
+      "description": "Route interactions between objects through a central mediator so they stop referencing each other directly."
+    },
+    {
+      "id": "memento",
+      "title": "Memento",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "4. Behavioral",
+      "path": "#/kata/memento",
+      "description": "Capture an object's state so it can be restored later, without exposing its internals."
+    },
+    {
+      "id": "observer",
+      "title": "Observer",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "4. Behavioral",
+      "path": "#/kata/observer",
+      "description": "Let objects subscribe to another object and get notified automatically when it changes."
+    },
+    {
+      "id": "state",
+      "title": "State",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "4. Behavioral",
+      "path": "#/kata/state",
+      "description": "Let an object change its behavior when its internal state changes, as if it changed class."
+    },
+    {
+      "id": "strategy",
+      "title": "Strategy",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "4. Behavioral",
+      "path": "#/kata/strategy",
+      "description": "Define a family of algorithms, encapsulate each one, and make them interchangeable at runtime."
+    },
+    {
+      "id": "template-method",
+      "title": "Template Method",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "4. Behavioral",
+      "path": "#/kata/template-method",
+      "description": "Define the skeleton of an algorithm once, and let each variant fill in specific steps."
+    },
+    {
+      "id": "visitor",
+      "title": "Visitor",
+      "track": "gof",
+      "track_name": "Gang of Four",
+      "section": "4. Behavioral",
+      "path": "#/kata/visitor",
+      "description": "Add new operations over a set of object types without changing those types."
+    },
+    {
+      "id": "worker-pool",
+      "title": "Worker Pool",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "5. Concurrency",
+      "path": "#/kata/worker-pool",
+      "description": "Run many tasks over a fixed set of reusable workers, capping concurrency instead of spawning one worker per task."
+    },
+    {
+      "id": "producer-consumer",
+      "title": "Producer-Consumer",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "5. Concurrency",
+      "path": "#/kata/producer-consumer",
+      "description": "Decouple code that creates work from code that processes it with a bounded queue between them, so each side runs at its own pace."
+    },
+    {
+      "id": "future-promise",
+      "title": "Future / Promise",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "5. Concurrency",
+      "path": "#/kata/future-promise",
+      "description": "Represent a value that isn't ready yet as a first-class object you can pass around, compose, and await, instead of blocking or nesting callbacks."
+    },
+    {
+      "id": "actor",
+      "title": "Actor",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "5. Concurrency",
+      "path": "#/kata/actor",
+      "description": "Wrap mutable state in a process that owns it and communicates only by messages, so state is updated one message at a time: no shared memory, no locks."
+    },
+    {
+      "id": "pub-sub",
+      "title": "Publish-Subscribe",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "5. Concurrency",
+      "path": "#/kata/pub-sub",
+      "description": "Let publishers broadcast messages to a topic and subscribers receive them, with neither side knowing about the other; a broker in the middle decouples them."
+    },
+    {
+      "id": "fan-out-fan-in",
+      "title": "Fan-out / Fan-in",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "5. Concurrency",
+      "path": "#/kata/fan-out-fan-in",
+      "description": "Split independent work across many concurrent workers (fan-out), then merge their results back into one stream (fan-in)."
+    },
+    {
+      "id": "layered",
+      "title": "Layered Architecture",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "6. Architectural",
+      "path": "#/kata/layered",
+      "description": "Organize a system into horizontal layers where each layer depends only on the ones beneath it, so responsibilities and change are contained."
+    },
+    {
+      "id": "model-view-controller",
+      "title": "Model-View-Controller",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "6. Architectural",
+      "path": "#/kata/model-view-controller",
+      "description": "Split a UI into a Model (state and rules), a View (presentation), and a Controller (input handling), so each can change independently."
+    },
+    {
+      "id": "hexagonal",
+      "title": "Hexagonal (Ports & Adapters)",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "6. Architectural",
+      "path": "#/kata/hexagonal",
+      "description": "Put the domain at the center and let the outside world plug in through interfaces the domain owns, so business logic never depends on frameworks, databases, or transports."
+    },
+    {
+      "id": "repository",
+      "title": "Repository",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "6. Architectural",
+      "path": "#/kata/repository",
+      "description": "Hide data access behind a collection-like interface, so the rest of the app stores and queries domain objects without knowing about SQL, an ORM, or an HTTP API."
+    },
+    {
+      "id": "unit-of-work",
+      "title": "Unit of Work",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "6. Architectural",
+      "path": "#/kata/unit-of-work",
+      "description": "Track every change made during a business transaction and commit them to the datastore as a single atomic unit, or roll them all back."
+    },
+    {
+      "id": "dependency-injection",
+      "title": "Dependency Injection",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "6. Architectural",
+      "path": "#/kata/dependency-injection",
+      "description": "Give an object its dependencies from the outside instead of letting it construct them, so what it depends on can be swapped, configured, and tested."
+    },
+    {
+      "id": "cqrs",
+      "title": "CQRS",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "6. Architectural",
+      "path": "#/kata/cqrs",
+      "description": "Split the write side (commands that change state) from the read side (queries that return it) into separate models, so each can be designed and scaled for its own job."
+    },
+    {
+      "id": "event-sourcing",
+      "title": "Event Sourcing",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "6. Architectural",
+      "path": "#/kata/event-sourcing",
+      "description": "Store state as an append-only log of events that happened, and rebuild current state by replaying them, instead of storing only the latest snapshot."
+    },
+    {
+      "id": "circuit-breaker",
+      "title": "Circuit Breaker",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "7. Distributed & Cloud",
+      "path": "#/kata/circuit-breaker",
+      "description": "Stop calling a failing dependency for a while: trip a 'breaker' after repeated failures so calls fail fast instead of piling up, then test for recovery."
+    },
+    {
+      "id": "retry",
+      "title": "Retry",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "7. Distributed & Cloud",
+      "path": "#/kata/retry",
+      "description": "Automatically re-attempt a failed operation that might succeed on a second try, with backoff and jitter so retries don't stampede the dependency."
+    },
+    {
+      "id": "timeout",
+      "title": "Timeout",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "7. Distributed & Cloud",
+      "path": "#/kata/timeout",
+      "description": "Cap how long you'll wait for an operation, so a slow or hung dependency fails fast and frees your resources instead of blocking forever."
+    },
+    {
+      "id": "bulkhead",
+      "title": "Bulkhead",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "7. Distributed & Cloud",
+      "path": "#/kata/bulkhead",
+      "description": "Partition resources into isolated pools so a failure or overload in one part can't consume everything and sink the whole system."
+    },
+    {
+      "id": "saga",
+      "title": "Saga",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "7. Distributed & Cloud",
+      "path": "#/kata/saga",
+      "description": "Coordinate a business transaction across services as a sequence of local steps, each with a compensating action to undo it, so there's consistency without a distributed lock."
+    },
+    {
+      "id": "cache-aside",
+      "title": "Cache-Aside",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "7. Distributed & Cloud",
+      "path": "#/kata/cache-aside",
+      "description": "Check a cache before the database; on a miss, load from the database, populate the cache, and return, so hot data is served fast without caching everything up front."
+    },
+    {
+      "id": "strangler-fig",
+      "title": "Strangler Fig",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "7. Distributed & Cloud",
+      "path": "#/kata/strangler-fig",
+      "description": "Replace a legacy system incrementally by routing traffic through a facade that sends migrated features to the new system and the rest to the old, until the old one is gone."
+    },
+    {
+      "id": "leader-election",
+      "title": "Leader Election",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "7. Distributed & Cloud",
+      "path": "#/kata/leader-election",
+      "description": "Have a group of identical nodes agree on one 'leader' to coordinate work, and automatically elect a new one if the leader fails, so exactly one node acts at a time."
+    },
+    {
+      "id": "message-channel",
+      "title": "Message Channel",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "8. Messaging & Integration",
+      "path": "#/kata/message-channel",
+      "description": "Connect a sender and a receiver through a named channel they both know, so they communicate by putting and taking messages instead of calling each other directly."
+    },
+    {
+      "id": "pipes-and-filters",
+      "title": "Pipes and Filters",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "8. Messaging & Integration",
+      "path": "#/kata/pipes-and-filters",
+      "description": "Break a processing task into independent filters connected by pipes, each filter doing one transformation and passing its output to the next, so stages compose, reorder, and scale independently."
+    },
+    {
+      "id": "content-based-router",
+      "title": "Content-Based Router",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "8. Messaging & Integration",
+      "path": "#/kata/content-based-router",
+      "description": "Inspect each message and send it to the right destination channel based on its content or type, so senders don't need to know which consumer should handle what."
+    },
+    {
+      "id": "splitter",
+      "title": "Splitter",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "8. Messaging & Integration",
+      "path": "#/kata/splitter",
+      "description": "Break a single message containing multiple elements into a series of individual messages, so each element can be routed and processed on its own."
+    },
+    {
+      "id": "aggregator",
+      "title": "Aggregator",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "8. Messaging & Integration",
+      "path": "#/kata/aggregator",
+      "description": "Collect related individual messages and combine them into a single message once a completion condition is met: the inverse of a splitter, and the 'gather' half of scatter-gather."
+    },
+    {
+      "id": "dead-letter-queue",
+      "title": "Dead Letter Queue",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "8. Messaging & Integration",
+      "path": "#/kata/dead-letter-queue",
+      "description": "Route messages that can't be processed (after retries, or because they're malformed or unroutable) to a separate queue instead of dropping them or blocking the main flow."
+    },
+    {
+      "id": "data-mapper",
+      "title": "Data Mapper",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "9. Data & Persistence",
+      "path": "#/kata/data-mapper",
+      "description": "Keep domain objects completely unaware of the database by moving all persistence into a separate mapper that translates between objects and rows in both directions."
+    },
+    {
+      "id": "active-record",
+      "title": "Active Record",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "9. Data & Persistence",
+      "path": "#/kata/active-record",
+      "description": "Wrap a database row in an object that carries both the data and the methods to persist it: the object knows how to find, save, and delete itself."
+    },
+    {
+      "id": "identity-map",
+      "title": "Identity Map",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "9. Data & Persistence",
+      "path": "#/kata/identity-map",
+      "description": "Keep a map of objects already loaded in a session so each database row is loaded once and represented by exactly one in-memory object, avoiding duplicate loads and inconsistent copies."
+    },
+    {
+      "id": "lazy-loading",
+      "title": "Lazy Loading",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "9. Data & Persistence",
+      "path": "#/kata/lazy-loading",
+      "description": "Defer loading a piece of data (usually a related object or collection) until the moment it's actually accessed, instead of loading everything up front."
+    },
+    {
+      "id": "data-transfer-object",
+      "title": "Data Transfer Object",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "9. Data & Persistence",
+      "path": "#/kata/data-transfer-object",
+      "description": "Carry data across a boundary (process, network, or layer) in a simple, behavior-free object shaped for the transfer, decoupling the wire/API shape from your internal domain model."
+    },
+    {
+      "id": "option-result",
+      "title": "Option / Result",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "10. Functional",
+      "path": "#/kata/option-result",
+      "description": "Model absence and failure as ordinary values: an Option that's Some or None, a Result that's Ok or Err, so the compiler and the reader can't ignore the case that something isn't there or went wrong."
+    },
+    {
+      "id": "currying",
+      "title": "Currying & Partial Application",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "10. Functional",
+      "path": "#/kata/currying",
+      "description": "Turn a multi-argument function into a chain of single-argument functions (currying), or fix some arguments now and supply the rest later (partial application), to specialize and compose functions."
+    },
+    {
+      "id": "memoization",
+      "title": "Memoization",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "10. Functional",
+      "path": "#/kata/memoization",
+      "description": "Cache the results of a pure function keyed by its arguments, so repeated calls with the same inputs return instantly instead of recomputing."
+    },
+    {
+      "id": "function-composition",
+      "title": "Function Composition",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "10. Functional",
+      "path": "#/kata/function-composition",
+      "description": "Build complex behavior by chaining small, single-purpose functions into a pipeline where each one's output feeds the next, instead of one large function or deeply nested calls."
+    },
+    {
+      "id": "immutability",
+      "title": "Immutability",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "10. Functional",
+      "path": "#/kata/immutability",
+      "description": "Never modify data in place; produce a new value with the change instead, so state is predictable, safe to share across threads, and easy to compare, snapshot, and undo."
+    },
+    {
+      "id": "lens",
+      "title": "Lens",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "10. Functional",
+      "path": "#/kata/lens",
+      "description": "Package a getter and an immutable setter for one focus into a composable value, so you can read and 'update' deeply nested immutable data without hand-writing the copy at every level."
+    },
+    {
+      "id": "container-presentational",
+      "title": "Container / Presentational",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "11. UI & Frontend",
+      "path": "#/kata/container-presentational",
+      "description": "Split a UI component into one part that fetches data and holds state (container) and one that only renders what it's given (presentational), so each is simple and reusable."
+    },
+    {
+      "id": "unidirectional-data-flow",
+      "title": "Unidirectional Data Flow",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "11. UI & Frontend",
+      "path": "#/kata/unidirectional-data-flow",
+      "description": "Make UI state flow in one direction: state renders the view, the view dispatches actions, a pure reducer produces the next state, so changes are predictable and traceable."
+    },
+    {
+      "id": "provider",
+      "title": "Provider / Context",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "11. UI & Frontend",
+      "path": "#/kata/provider",
+      "description": "Make a value available to a whole subtree of components without passing it manually through every intermediate level: provide once at the top, consume anywhere below."
+    },
+    {
+      "id": "reactive-state",
+      "title": "Reactive State",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "11. UI & Frontend",
+      "path": "#/kata/reactive-state",
+      "description": "Model state as observable values that automatically notify everything derived from them, so views and computed values update themselves when their inputs change, with no manual wiring."
+    },
+    {
+      "id": "optimistic-ui",
+      "title": "Optimistic UI",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "11. UI & Frontend",
+      "path": "#/kata/optimistic-ui",
+      "description": "Update the interface immediately as if a server action already succeeded, then reconcile with the real response, rolling back if it actually failed."
+    },
+    {
+      "id": "compound-components",
+      "title": "Compound Components",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "11. UI & Frontend",
+      "path": "#/kata/compound-components",
+      "description": "Build a set of components that work together and share implicit state through a common parent, so users compose them freely instead of configuring one component with a wall of props."
+    },
+    {
+      "id": "blue-green",
+      "title": "Blue-Green Deployment",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "12. Deployment & DevOps",
+      "path": "#/kata/blue-green",
+      "description": "Run two identical production environments, one live (blue) and one idle (green): deploy the new version to the idle one, then switch all traffic at once, with instant rollback by switching back."
+    },
+    {
+      "id": "canary",
+      "title": "Canary Release",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "12. Deployment & DevOps",
+      "path": "#/kata/canary",
+      "description": "Roll a new version out to a small slice of traffic first, watch its metrics, and only widen the rollout if it's healthy, limiting the blast radius of a bad release."
+    },
+    {
+      "id": "rolling-deployment",
+      "title": "Rolling Deployment",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "12. Deployment & DevOps",
+      "path": "#/kata/rolling-deployment",
+      "description": "Replace the old version with the new one incrementally, a few instances at a time, so the service stays up throughout and no second environment is needed."
+    },
+    {
+      "id": "feature-flags",
+      "title": "Feature Flags",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "12. Deployment & DevOps",
+      "path": "#/kata/feature-flags",
+      "description": "Wrap new functionality in a runtime switch so it can be turned on or off (per environment, user, or cohort) without redeploying, decoupling 'deploy the code' from 'release the feature'."
+    },
+    {
+      "id": "sidecar",
+      "title": "Sidecar",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "12. Deployment & DevOps",
+      "path": "#/kata/sidecar",
+      "description": "Deploy a helper component alongside the main application in the same unit, handling cross-cutting concerns (proxying, logging, TLS, config) out-of-process so the app stays focused and language-agnostic."
+    },
+    {
+      "id": "infrastructure-as-code",
+      "title": "Infrastructure as Code",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "12. Deployment & DevOps",
+      "path": "#/kata/infrastructure-as-code",
+      "description": "Define and provision infrastructure through version-controlled code that declares the desired state, so environments are reproducible, reviewable, and rebuildable instead of hand-configured."
+    },
+    {
+      "id": "god-object",
+      "title": "God Object",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "13. Anti-Patterns",
+      "path": "#/kata/god-object",
+      "description": "One class or module that knows and does far too much: the anti-pattern of concentrating responsibilities into a single all-powerful object instead of distributing them."
+    },
+    {
+      "id": "spaghetti-code",
+      "title": "Spaghetti Code",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "13. Anti-Patterns",
+      "path": "#/kata/spaghetti-code",
+      "description": "Code with no discernible structure (tangled control flow, deep nesting, and everything reaching into everything) so you can't follow, change, or test it without pulling the whole knot."
+    },
+    {
+      "id": "golden-hammer",
+      "title": "Golden Hammer",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "13. Anti-Patterns",
+      "path": "#/kata/golden-hammer",
+      "description": "Over-relying on one familiar tool, pattern, or technology for every problem, reaching for what you know instead of what fits, so solutions get forced into the wrong shape."
+    },
+    {
+      "id": "premature-optimization",
+      "title": "Premature Optimization",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "13. Anti-Patterns",
+      "path": "#/kata/premature-optimization",
+      "description": "Optimizing code before knowing whether it's a bottleneck, trading readability and time for speed the program doesn't need, often making the wrong part faster."
+    },
+    {
+      "id": "copy-paste-programming",
+      "title": "Copy-Paste Programming",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "13. Anti-Patterns",
+      "path": "#/kata/copy-paste-programming",
+      "description": "Solving a repeated need by copying an existing block of code and tweaking it, instead of extracting a shared abstraction, scattering duplicates that must all be found and fixed together, but never are."
+    },
+    {
+      "id": "rag",
+      "title": "Retrieval-Augmented Generation",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/rag",
+      "description": "Retrieve the few documents relevant to a question and put them in the prompt, so the model answers from your data instead of its memory."
+    },
+    {
+      "id": "chunking-embedding",
+      "title": "Chunking & Embedding",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/chunking-embedding",
+      "description": "Split documents into right-sized, overlapping units and turn each into a vector, so retrieval can find the specific piece that answers a question."
+    },
+    {
+      "id": "hybrid-search",
+      "title": "Hybrid Search & Reranking",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/hybrid-search",
+      "description": "Retrieve with both keyword and vector search, merge the results, then rerank the merged set so the best chunks land at the top."
+    },
+    {
+      "id": "query-rewriting",
+      "title": "Query Rewriting",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/query-rewriting",
+      "description": "Transform the user's raw question before retrieval (expand, decompose, or hypothesize) so the search actually matches the stored chunks."
+    },
+    {
+      "id": "structured-output",
+      "title": "Structured Output",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/structured-output",
+      "description": "Constrain the model to emit data matching a schema, so downstream code parses a validated object instead of scraping prose."
+    },
+    {
+      "id": "prompt-chaining",
+      "title": "Prompt Chaining",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/prompt-chaining",
+      "description": "Break a complex task into a sequence of focused model calls, each doing one step and feeding the next, instead of one overloaded prompt."
+    },
+    {
+      "id": "few-shot",
+      "title": "Few-Shot Prompting",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/few-shot",
+      "description": "Steer the model by putting a few worked examples in the prompt, so it matches your format and labels without any fine-tuning."
+    },
+    {
+      "id": "react",
+      "title": "ReAct Loop",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/react",
+      "description": "Interleave reasoning and tool actions in a loop (think, act, observe, repeat) so the model gathers what it needs before answering."
+    },
+    {
+      "id": "tool-use",
+      "title": "Tool Use",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/tool-use",
+      "description": "Give the model a set of typed tools it can call; the runtime executes the call and returns the result, so the model can act on the world."
+    },
+    {
+      "id": "reflection",
+      "title": "Reflection",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/reflection",
+      "description": "Have the model critique its own output against criteria and revise it, looping until it passes or a limit is hit."
+    },
+    {
+      "id": "router",
+      "title": "Router",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/router",
+      "description": "Classify each request and dispatch it to the handler, model, or path best suited to it, instead of sending everything down one route."
+    },
+    {
+      "id": "memory",
+      "title": "Memory",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/memory",
+      "description": "Give an agent memory beyond one context window (a rolling short-term summary and a retrievable long-term store) instead of resending everything."
+    },
+    {
+      "id": "llm-as-judge",
+      "title": "LLM-as-Judge",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/llm-as-judge",
+      "description": "Use a model to evaluate outputs against a rubric (scoring, comparing, or gating) where no deterministic check exists."
+    },
+    {
+      "id": "guardrails",
+      "title": "Guardrails",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/guardrails",
+      "description": "Validate and filter inputs and outputs against policy (schema, content, safety, PII) before they reach the model or the user."
+    },
+    {
+      "id": "semantic-caching",
+      "title": "Semantic Caching",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/semantic-caching",
+      "description": "Cache model responses keyed by meaning, so a near-duplicate request returns a stored answer instead of a fresh, expensive call."
+    },
+    {
+      "id": "model-cascade",
+      "title": "Model Cascade",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/model-cascade",
+      "description": "Try a cheap, fast model first and escalate to a stronger one only when the cheap one isn't confident enough."
+    },
+    {
+      "id": "human-in-the-loop",
+      "title": "Human-in-the-Loop",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "14. AI & LLM Patterns",
+      "path": "#/kata/human-in-the-loop",
+      "description": "Pause an agent for human approval or input at high-stakes or uncertain steps, then resume with the decision."
+    },
+    {
+      "id": "playbook-json-low-code",
+      "title": "Building a JSON Low-Code Framework",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "15. Playbooks",
+      "path": "#/kata/playbook-json-low-code",
+      "description": "Ship behavior as data: a JSON document describes a form, page, or rule, and a runtime turns it into a working UI or decision without a redeploy."
+    },
+    {
+      "id": "playbook-workflow-engine",
+      "title": "Building a Workflow Engine",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "15. Playbooks",
+      "path": "#/kata/playbook-workflow-engine",
+      "description": "Run a multi-step process reliably (steps, state, retries, and compensation) where the flow is data an orchestrator drives, and a crash resumes instead of restarting."
+    },
+    {
+      "id": "playbook-multi-agent",
+      "title": "Orchestrating Multi-Agent Tasks",
+      "track": "modern",
+      "track_name": "Modern Patterns",
+      "section": "15. Playbooks",
+      "path": "#/kata/playbook-multi-agent",
+      "description": "Coordinate several LLM agents and their tools on one task: a supervisor routes work, agents call tools, and the whole run is logged, bounded, and resumable."
+    }
+  ]
+}
