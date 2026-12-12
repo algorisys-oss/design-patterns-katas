@@ -7,12 +7,15 @@ import { cn, freqDots } from "@/lib/utils";
 import { getAdjacent, loadBlocks, type Block, type Kata } from "@/lib/content";
 import { categoryLabel } from "@/lib/categories";
 import { Lessons, useLessonComplete } from "@/lib/lessons";
+import { isEmbedded } from "@/lib/skillzengine-bridge";
 
 export function KataView({ kata }: { kata: Kata }) {
   const dots = freqDots(kata.frequency);
   const isPrinciple = kata.kind === "principle";
   const isPlaybook = kata.kind === "playbook";
   const done = useLessonComplete(kata.id);
+  // SkillzEngine has no "un-complete", so there a finished lesson stays finished.
+  const locked = isEmbedded && done;
   const endRef = React.useRef<HTMLDivElement>(null);
   const autoMarked = React.useRef(false);
 
@@ -51,12 +54,14 @@ export function KataView({ kata }: { kata: Kata }) {
   // they've spent the estimated reading time (counted while the tab is visible) and are
   // still at the end. Scrolling very fast to the bottom therefore does NOT complete it.
   // Only ever marks (never un-marks), and only once per visit, so a manual un-mark sticks.
+  // Off inside SkillzEngine: there, completing counts towards a tracked path, so it takes
+  // a deliberate click.
   React.useEffect(() => {
     autoMarked.current = false;
     const sentinel = endRef.current;
     // No body yet means nothing to have read, so the sentinel would otherwise be
     // visible immediately and complete the lesson for free.
-    if (!sentinel || !blocks) return;
+    if (isEmbedded || !sentinel || !blocks) return;
 
     let activeMs = 0;
     let resumedAt: number | null = document.visibilityState === "visible" ? Date.now() : null;
@@ -122,12 +127,13 @@ export function KataView({ kata }: { kata: Kata }) {
           <button
             type="button"
             onClick={() => Lessons.toggle(kata.id)}
+            disabled={locked}
             aria-pressed={done}
-            title={done ? "Marked complete. Click to undo" : "Mark this lesson complete"}
+            title={locked ? "Completed" : done ? "Marked complete. Click to undo" : "Mark this lesson complete"}
             className={cn(
               "ml-auto inline-flex items-center gap-1.5 rounded-full border px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.06em] transition-colors",
               done
-                ? "border-transparent bg-primary text-primary-foreground hover:bg-primary/90"
+                ? cn("border-transparent bg-primary text-primary-foreground", !locked && "hover:bg-primary/90")
                 : "border-border text-muted-foreground hover:border-primary/50 hover:text-foreground",
             )}
           >
@@ -187,7 +193,8 @@ export function KataView({ kata }: { kata: Kata }) {
         </section>
       ))}
 
-      {kata.tags.length > 0 && (
+      {/* Tags filter the sidebar, which SkillzEngine replaces. */}
+      {!isEmbedded && kata.tags.length > 0 && (
         <div className="mt-14 flex flex-wrap gap-2 border-t border-border pt-6">
           {kata.tags.map((t) => (
             <Link key={t} to={`?tag=${encodeURIComponent(t)}`} aria-label={`Filter by ${t}`}>
@@ -208,10 +215,11 @@ export function KataView({ kata }: { kata: Kata }) {
         <button
           type="button"
           onClick={() => Lessons.toggle(kata.id)}
+          disabled={locked}
           className={cn(
             "inline-flex items-center gap-2 rounded-lg border px-4 py-2 text-[14px] font-semibold transition-colors",
             done
-              ? "border-primary/40 bg-primary/10 text-foreground hover:bg-primary/15"
+              ? cn("border-primary/40 bg-primary/10 text-foreground", !locked && "hover:bg-primary/15")
               : "border-border text-muted-foreground hover:border-primary/50 hover:text-foreground",
           )}
         >
@@ -220,7 +228,7 @@ export function KataView({ kata }: { kata: Kata }) {
         </button>
       </div>
 
-      <PrevNext id={kata.id} />
+      {!isEmbedded && <PrevNext id={kata.id} />}
     </article>
   );
 }

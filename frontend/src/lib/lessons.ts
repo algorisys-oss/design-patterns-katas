@@ -5,6 +5,9 @@
 // offline and can later sync to the SkillzEngine LMS. Records are keyed by kata id
 // with a { completedAt } timestamp for last-write-wins merges.
 //
+// Embedded in SkillzEngine, SkillzEngine owns progress instead: the completed set comes
+// from the bridge, completing is one-way, and this browser's own store is left alone.
+//
 // React reads it through `useCompletedLessons()` / `useLessonComplete(id)` (backed by
 // useSyncExternalStore); imperative callers use the `Lessons` object, also exposed as
 // `window.KatasLessons`.
@@ -12,13 +15,13 @@
 import * as React from "react";
 import { katas } from "./content";
 import { createKvStore } from "./kv-store";
-import { notifyCompletion } from "./skillzengine-bridge";
+import { getCompleted, isEmbedded, reportCompleted, subscribeCompleted } from "./skillzengine-bridge";
 
 interface LessonRecord {
   completedAt: number;
 }
 
-const store = createKvStore("skillz-katas", "lessons");
+const store = isEmbedded ? null : createKvStore("skillz-katas", "lessons");
 
 // Immutable snapshot for useSyncExternalStore: its identity changes only on write.
 let completed: ReadonlySet<string> = new Set<string>();
@@ -28,8 +31,7 @@ function emit(): void {
   for (const l of listeners) l();
 }
 
-const ready: Promise<void> = store
-  .getAll()
+const ready: Promise<void> = (store?.getAll() ?? Promise.resolve({}))
   .then((rows) => {
     completed = new Set(Object.keys(rows));
     emit();
@@ -38,18 +40,26 @@ const ready: Promise<void> = store
     /* storage unavailable: start empty */
   });
 
-function setComplete(id: string, done: boolean, silent = false): void {
+if (isEmbedded) {
+  subscribeCompleted(() => {
+    completed = getCompleted();
+    emit();
+  });
+}
+
+function setComplete(id: string, done: boolean): void {
   if (done === completed.has(id)) return;
+  if (isEmbedded) {
+    if (done) reportCompleted(id);
+    return;
+  }
   const next = new Set(completed);
   if (done) {
     next.add(id);
-    void store.set(id, { completedAt: Date.now() } satisfies LessonRecord);
-    if (!silent) {
-      void notifyCompletion(id);
-    }
+    void store?.set(id, { completedAt: Date.now() } satisfies LessonRecord);
   } else {
     next.delete(id);
-    void store.remove(id);
+    void store?.remove(id);
   }
   completed = next;
   emit();
@@ -74,20 +84,20 @@ export const Lessons = {
   completedIds(): string[] {
     return [...completed];
   },
-  complete(id: string, silent = false): void {
-    setComplete(id, true, silent);
+  complete(id: string): void {
+    setComplete(id, true);
   },
-  uncomplete(id: string, silent = false): void {
-    setComplete(id, false, silent);
+  uncomplete(id: string): void {
+    setComplete(id, false);
   },
-  toggle(id: string, silent = false): void {
-    setComplete(id, !completed.has(id), silent);
+  toggle(id: string): void {
+    setComplete(id, !completed.has(id));
   },
   /** Clear all completion (this learner starts over). */
   reset(): void {
-    if (completed.size === 0) return;
+    if (isEmbedded || completed.size === 0) return;
     completed = new Set();
-    void store.clear();
+    void store?.clear();
     emit();
   },
   /** Subscribe to changes; returns an unsubscribe fn. */

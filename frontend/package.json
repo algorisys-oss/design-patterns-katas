@@ -9,6 +9,7 @@
     "dev": "npm run content && vite",
     "build": "npm run content && vite build",
     "preview": "vite preview",
+    "test": "npm run content && node --test",
     "deploy": "bash ../scripts/deploy.sh"
   },
   "dependencies": {

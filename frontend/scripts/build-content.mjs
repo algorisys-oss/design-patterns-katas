@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
 import { marked } from "marked";
 import hljs from "highlight.js";
+import { buildKataCatalog, buildLearningPathMetadata } from "./skillzengine-catalog.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const CONTENT_DIR = resolve(__dirname, "../../content");
@@ -17,9 +18,10 @@ const PUBLIC_DIR = resolve(__dirname, "../public/content");
 const KATA_DIR = join(PUBLIC_DIR, "katas");
 // Category order comes from the shared registry (src/lib/categories.json) so the build
 // and the app agree, and new families are a one-entry data change.
-const CATEGORY_ORDER = JSON.parse(
+const CATEGORIES = JSON.parse(
   readFileSync(resolve(__dirname, "../src/lib/categories.json"), "utf8"),
-).map((c) => c.slug);
+);
+const CATEGORY_ORDER = CATEGORIES.map((c) => c.slug);
 const LANG_ORDER = ["javascript", "node-js", "python", "elixir", "go", "java", "csharp", "rust", "zig"];
 // zig has no hljs grammar (11.x), so its fences fall through to highlightAuto.
 const HLJS_ALIAS = { javascript: "javascript", js: "javascript", python: "python", elixir: "elixir", go: "go", java: "java", csharp: "csharp", cs: "csharp", rust: "rust" };
@@ -247,6 +249,16 @@ writeFileSync(
   join(PUBLIC_DIR, "search.json"),
   JSON.stringify(Object.fromEntries(katas.map((k) => [k.id, k.search]))),
 );
+
+// SkillzEngine reads these from the site root, next to index.html.
+const SITE_ROOT = dirname(PUBLIC_DIR);
+const kataAppUrl = process.env.KATA_APP_URL || undefined;
+for (const [name, value] of Object.entries({
+  "kata-catalog.json": buildKataCatalog(katas, CATEGORIES),
+  "learning-path-metadata.json": buildLearningPathMetadata(katas, CATEGORIES, kataAppUrl),
+})) {
+  writeFileSync(join(SITE_ROOT, name), JSON.stringify(value, null, 2) + "\n");
+}
 
 const kb = (n) => Math.round(n / 1024);
 const indexKb = kb(JSON.stringify(index).length);
